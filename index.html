@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello World</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: #111;
+      font-family: sans-serif;
+    }
+    h1 {
+      font-size: 5rem;
+      transition: color 0.5s ease;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="text">Hello World</h1>
+  <script>
+    const colors = ['#FF5733', '#33FF57', '#3357FF', '#FF33F5', '#F5FF33', '#33FFF5', '#FF8C33'];
+    let i = 0;
+    const el = document.getElementById('text');
+    el.style.color = colors[0];
+    setInterval(() => {
+      i = (i + 1) % colors.length;
+      el.style.color = colors[i];
+    }, 3000);
+  </script>
+</body>
+</html>
